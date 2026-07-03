@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "noodle-quest",
+    "name": "Noodle Quest",
     "slug": "noodle-quest",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,6 +19,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-audio"
+    ]
   }
 }
